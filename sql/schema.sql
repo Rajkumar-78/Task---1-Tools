@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS sales (
+    id BIGSERIAL PRIMARY KEY,
+    region TEXT NOT NULL,
+    amount NUMERIC(12,2) NOT NULL,
+    sale_date DATE NOT NULL
+);
